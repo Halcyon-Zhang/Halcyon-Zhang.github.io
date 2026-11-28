@@ -19,9 +19,9 @@ My research focuses on **long-horizon agents**, with two main threads:
 I am currently a post-training research intern on the **Tencent Hunyuan** LLM team.
 
 # 🔥 News
-- *2026.11*: &nbsp;🚀 **Hy4** is officially released! Glad to have contributed to its long-horizon agent capabilities as part of the Tencent Hunyuan team. [[Blog](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)]
+- *2026.11*: &nbsp;🚀 **Hy4** is officially released! I am responsible for its **ProgramBench** data synthesis and training, where Hy4 reaches domestic SOTA among contemporaneous models; I also work on other long-horizon agent tasks across law, finance, coding, and games. [[Blog](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)]
 - *2026.10*: &nbsp;📄 *MMSearch-OPD* is released on [arXiv](https://arxiv.org/abs/2610.22240).
-- *2026.08*: &nbsp;🚀 **Hy4-preview** (770B MoE, 1M context) is released and open-sourced. [[GitHub](https://github.com/Tencent-Hunyuan/Hy4-preview)]
+- *2026.08*: &nbsp;🚀 **Hy4-preview** (770B MoE, 1M context) is released and open-sourced. Contributed ProgramBench data synthesis and SFT/RL training for long-horizon coding. [[GitHub](https://github.com/Tencent-Hunyuan/Hy4-preview)]
 - *2026.08*: &nbsp;🎉 *DocDancer* is accepted to **EMNLP 2026**.
 - *2026.08*: &nbsp;📄 *DeepVoyager-VL* is released on [arXiv](https://arxiv.org/abs/2608.01827).
 - *2026.07*: &nbsp;🎉 *DeltaUI* is accepted to **ACM MM 2026**.
@@ -29,9 +29,9 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 <details class='news-more'><summary>Show more</summary>
 <div markdown="1">
 
-- *2026.07*: &nbsp;🚀 **Hy3** is officially released and open-sourced. [[GitHub](https://github.com/Tencent-Hunyuan/Hy3)]
+- *2026.07*: &nbsp;🚀 **Hy3** is officially released and open-sourced. Contributed ProgramBench data synthesis and SFT/RL training. [[GitHub](https://github.com/Tencent-Hunyuan/Hy3)]
 - *2026.05*: &nbsp;🎉 *ANCHOR* is accepted to **KDD 2026**.
-- *2026.04*: &nbsp;🚀 **Hy3-preview** is released and open-sourced. [[Blog](https://www.tencent.com/tencent-unveils-hy3-preview-model-enhances-agent-capabilities-and-real-world-usability/)]
+- *2026.04*: &nbsp;🚀 **Hy3-preview** is released and open-sourced. Contributed ProgramBench data synthesis and SFT/RL training. [[Blog](https://www.tencent.com/tencent-unveils-hy3-preview-model-enhances-agent-capabilities-and-real-world-usability/)]
 - *2026.04*: &nbsp;🎉 One paper on tool-use trajectory verification is accepted to **ACL 2026 Findings**.
 - *2026.04*: &nbsp;💼 Joined **Tencent Hunyuan** as a post-training research intern (Qingyun Program).
 - *2026.02*: &nbsp;📄 *BrowseComp-V³* is released on [arXiv](https://arxiv.org/abs/2602.12876).
@@ -119,7 +119,7 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 - **[DataFlow](https://github.com/OpenDCAI/DataFlow)** *(core contributor)*: a data-centric framework for LLM data preparation.
 
 # 💻 Internships
-- *2026.04 – present*: **Tencent**, Hunyuan LLM team, post-training research intern (Qingyun Program). Leads ProgramBench-oriented data synthesis for long-horizon coding agents, and applies the data to SFT and RL training of the Hunyuan models.
+- *2026.04 – present*: **Tencent**, Hunyuan LLM team, post-training research intern (Qingyun Program). Works on ProgramBench-oriented data synthesis for long-horizon coding agents, and applies the data to SFT and RL training of the Hunyuan models.
 - *2025.07 – 2026.01*: **Huawei**, ICT BG, post-training research intern. Built a multimodal deep-search agent with tree-search trajectory synthesis, SFT cold start, and RL.
 
 # 📖 Education
