@@ -1,0 +1,155 @@
+---
+---
+
+/*
+ *    Minimal Mistakes Jekyll Theme
+ *
+ *  - Michael Rose
+ *  - mademistakes.com
+ *  - https://twitter.com/mmistakes
+ *
+*/
+
+@import "vendor/breakpoint/breakpoint"; // media query mixins
+@import "variables";
+@import "mixins";
+@import "vendor/susy/susy";
+
+@import "reset";
+@import "base";
+
+@import "utilities";
+@import "animations";
+@import "tables";
+@import "buttons";
+@import "notices";
+@import "masthead";
+@import "navigation";
+@import "footer";
+@import "syntax";
+
+@import "forms";
+
+@import "page";
+@import "archive";
+@import "sidebar";
+
+@import "vendor/font-awesome/fontawesome";
+@import "vendor/font-awesome/solid";
+@import "vendor/font-awesome/brands";
+@import "vendor/magnific-popup/magnific-popup";
+@import "print";
+
+.paper-box {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-bottom: 1px #efefef solid;
+    padding: 2em 0 2em 0;
+    
+
+    .paper-box-image{
+        justify-content: center;
+        display: flex;
+        width: 100%;
+        order: 2;
+        img {
+            max-width: 400px;
+            box-shadow: 3px 3px 6px #888;
+            object-fit: cover;
+        }
+    }
+    
+    .paper-box-text{
+        max-width: 100%;
+        order: 1;
+    }
+    
+    @include breakpoint($medium) {
+        .paper-box-image{
+            justify-content: left;
+            min-width: 200px;
+            max-width: 40%;
+            order: 1;
+        }
+        
+        .paper-box-text{
+            justify-content: left;
+            padding-left: 2em;
+            max-width: 60%;
+            order: 2;
+        }
+
+    }
+
+
+}
+
+$scroll_offset : 2em;
+h1:before, .anchor:before { 
+    content: ''; 
+    display: block; 
+    position: relative; 
+    width: 0; 
+    height: $scroll_offset; 
+    margin-top: -$scroll_offset;
+}
+
+.badge {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    position: absolute;
+    margin-top: .5em;
+    margin-left: -.5em;
+    color: white;
+    background-color: #00369f;
+    font-size: .8em;
+}
+/* ===== Custom theme (Halcyon) ===== */
+$accent: #8c1515;          // PKU red
+$accent-soft: #f7ecec;
+body { color: #2b2b2b; line-height: 1.65; }
+a { color: $accent; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.page__content h1 {
+    font-size: 1.35em; font-weight: 700; border-bottom: 2px solid $accent-soft;
+    padding-bottom: .3em; margin-top: 1.8em;
+}
+.badge { background-color: $accent; border-radius: 4px; font-weight: 600; letter-spacing: .02em; }
+.paper-box {
+    border: 1px solid #eee; border-radius: 10px; padding: 1em !important;
+    margin-bottom: 1.2em; box-shadow: 0 1px 3px rgba(0,0,0,.04);
+    transition: box-shadow .2s ease, transform .2s ease;
+    &:hover { box-shadow: 0 6px 18px rgba(0,0,0,.08); transform: translateY(-2px); }
+    .paper-box-image img { border-radius: 6px; border: 1px solid #f0f0f0; }
+    .paper-box-text p:first-child { font-size: 1.05em; }
+}
+.pub-btn {
+    display: inline-block; font-size: .8em; font-weight: 600; padding: .15em .8em;
+    border: 1px solid $accent; border-radius: 999px; color: $accent;
+    &:hover { background: $accent; color: #fff; text-decoration: none; }
+}
+.venue {
+    display: inline-block; font-size: .75em; font-weight: 700; padding: .05em .55em; margin-right: .4em;
+    border-radius: 4px; background: $accent-soft; color: $accent; vertical-align: .1em;
+}
+.pub-note { font-size: .85em; color: #888; }
+.page__content h2 { font-size: 1.05em; font-weight: 600; color: #555; border-bottom: none; margin: 1.2em 0 .6em; }
+.cit:not(:empty) { font-size: .78em; color: #777; margin-left: .3em; }
+.page__content li { margin-bottom: .45em; }
+/* Publication list (text-only, chronological) */
+.pub-list { list-style: none; margin-left: 0; padding-left: 0; }
+.pub-list li { margin-bottom: 1.1em; padding-left: .9em; border-left: 3px solid $accent-soft; }
+.pub-list li:hover { border-left-color: $accent; }
+.pub-list p { margin: 0 0 .15em; }
+.pub-title { font-weight: 600; }
+.pub-authors { font-size: .9em; color: #555; }
+.pub-meta { font-size: .85em; }
+.pub-venue { font-weight: 700; font-style: italic; color: $accent; margin-right: .3em; }
+.news-more summary { cursor: pointer; color: $accent; font-size: .9em; font-weight: 600; margin: -.4em 0 .6em 1.2em; list-style: none; }
+.news-more summary::-webkit-details-marker { display: none; }
+.news-more summary::before { content: '▸ '; }
+.news-more[open] summary::before { content: '▾ '; }
+.news-more[open] summary { margin-bottom: .2em; }

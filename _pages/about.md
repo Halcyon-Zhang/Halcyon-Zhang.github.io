@@ -1,0 +1,136 @@
+---
+permalink: /
+title: ""
+excerpt: ""
+author_profile: true
+redirect_from: 
+  - /about/
+  - /about.html
+---
+
+<span class='anchor' id='about-me'></span>
+
+I am a Ph.D. student in Computer Science at the School of Computer Science, **Peking University** (2023 – present), supervised by Prof. Donghong Liu and co-supervised by Prof. Bin Cui and Asst. Prof. Wentao Zhang. Before that, I received my B.Eng. in Computer Science from **Harbin Institute of Technology** (2019 – 2023).
+
+My research focuses on **long-horizon and multimodal agents**, especially **multimodal deep search**: agents that interact with the open web over dozens of turns to find and combine information spread across web pages and modalities. My work covers:
+- **Evaluation**: verifiable benchmarks with process-level (sub-goal) evaluation for multimodal browsing agents.
+- **Data synthesis**: building long-horizon training tasks where visual information sits mid-chain and steers later retrieval.
+- **Training**: SFT cold start, reinforcement learning, and on-policy distillation that give dense process feedback over long trajectories.
+
+I am currently a post-training research intern on the **Tencent Hunyuan** LLM team.
+
+# 🔥 News
+- *2026.11*: &nbsp;🚀 **Hy4** is officially released! Glad to have contributed to its long-horizon agent capabilities as part of the Tencent Hunyuan team. [[Blog](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)]
+- *2026.10*: &nbsp;📄 *MMSearch-OPD* is released on [arXiv](https://arxiv.org/abs/2610.22240).
+- *2026.08*: &nbsp;🚀 **Hy4-preview** (770B MoE, 1M context) is released and open-sourced. [[GitHub](https://github.com/Tencent-Hunyuan/Hy4-preview)]
+- *2026.08*: &nbsp;🎉 *DocDancer* is accepted to **EMNLP 2026**.
+- *2026.08*: &nbsp;📄 *DeepVoyager-VL* is released on [arXiv](https://arxiv.org/abs/2608.01827).
+- *2026.07*: &nbsp;🎉 *DeltaUI* is accepted to **ACM MM 2026**.
+
+<details class='news-more'><summary>Show more</summary>
+<div markdown="1">
+
+- *2026.07*: &nbsp;🚀 **Hy3** is officially released and open-sourced. [[GitHub](https://github.com/Tencent-Hunyuan/Hy3)]
+- *2026.05*: &nbsp;🎉 *ANCHOR* is accepted to **KDD 2026**.
+- *2026.04*: &nbsp;🚀 **Hy3-preview** is released and open-sourced. [[Blog](https://www.tencent.com/tencent-unveils-hy3-preview-model-enhances-agent-capabilities-and-real-world-usability/)]
+- *2026.04*: &nbsp;🎉 One paper on tool-use trajectory verification is accepted to **ACL 2026 Findings**.
+- *2026.04*: &nbsp;💼 Joined **Tencent Hunyuan** as a post-training research intern (Qingyun Program).
+- *2026.02*: &nbsp;📄 *BrowseComp-V³* is released on [arXiv](https://arxiv.org/abs/2602.12876).
+- *2025.09*: &nbsp;🎉 *MME-VideoOCR* is accepted to **NeurIPS 2025**.
+- *2025.04*: &nbsp;🎉 *AdaMixT* is accepted to **IJCAI 2025**.
+
+</div>
+</details>
+
+# 📝 Publications
+
+<p class='pub-note'>* : equal contribution. See also <a href='https://scholar.google.com/citations?user=mekXxG4AAAAJ'>Google Scholar</a>.</p>
+
+<ul class='pub-list'>
+
+<li><p class='pub-title'>MMSearch-OPD: Easy Made Hard, Hard Made Learnable for Long-Horizon Multimodal Search Agents</p>
+<p class='pub-authors'><b>Huanyao Zhang*</b>, Jiepeng Zhou*, Jiaye Lin*, On Tai Tang, Jingtian Hao, Mugeng Liu, Ru Peng, Lang Mei, Xiaohan Yu, Liyan Liu, Chong Chen, Wentao Zhang</p>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2610.22240'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/MMSearch-OPD'>Code</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:LkGwnXOMwfcC'></span></p></li>
+
+<li><p class='pub-title'>Long-MDR: Long-Context Reinforcement Learning for Multimodal Deep-Research Agents</p>
+<p class='pub-authors'>On Tai Tang, <b>Huanyao Zhang</b>, Jiepeng Zhou, Wentao Zhang</p>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2610.05195'>Paper</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:Se3iqnhoufwC'></span></p></li>
+
+<li><p class='pub-title'>DocDancer: Towards Agentic Document-Grounded Information Seeking</p>
+<p class='pub-authors'>Qintong Zhang, Xinjie Lv, Jialong Wu, Baixuan Li, Zhengwei Tao, Guochen Yan, <b>Huanyao Zhang</b>, Bin Wang, Jiahao Xu, Haitao Mi, Wentao Zhang</p>
+<p class='pub-meta'><span class='pub-venue'>EMNLP 2026</span> [<a href='https://arxiv.org/abs/2601.05163'>Paper</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:2osOgNQ5qMEC'></span></p></li>
+
+<li><p class='pub-title'>DeltaUI: Framework-Normalized UI State Transition Modeling for Multi-Task Front-End Engineering</p>
+<p class='pub-authors'>Jiaye Lin*, Zhongxu Guan*, <b>Huanyao Zhang*</b>, Zonghao Ying, Yuehan Zhang, Bohan Zeng, Jiepeng Zhou, Peilin Zhao, Wentao Zhang</p>
+<p class='pub-meta'><span class='pub-venue'>ACM MM 2026</span> <span class='cit show_paper_citations' data='mekXxG4AAAAJ:UebtZRa9Y70C'></span></p></li>
+
+<li><p class='pub-title'>DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents</p>
+<p class='pub-authors'><b>Huanyao Zhang*</b>, Jiepeng Zhou*, Runhao Zhao*, Yanzhe Shan, Jiaoyang Chen, Bowen Zhou, Bo Li, Fang Wang, et al.</p>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2608.01827'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/DeepVoyager-VL'>Code</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:Y0pCki6q_DkC'></span></p></li>
+
+<li><p class='pub-title'>ANCHOR: Taming Entropy Dynamics for Stable and Efficient Reasoning of Large Language Models</p>
+<p class='pub-authors'>Cong Qin, Jiaye Lin, Xiaoliang Fu, Yangyi Fang, Chaowen Hu, <b>Huanyao Zhang</b>, Yifu Guo, Zheyuan Gu, Kaitong Qin, Jiawen Kang, Deyang Ding, Peilin Zhao</p>
+<p class='pub-meta'><span class='pub-venue'>KDD 2026</span> <span class='cit show_paper_citations' data='mekXxG4AAAAJ:W7OEmFMy1HYC'></span></p></li>
+
+<li><p class='pub-title'>SearchArt: Training Long-Horizon Search Agent with Scalable Synthetic and Verified Task</p>
+<p class='pub-authors'>Lang Mei, Xiaohan Yu, Chong Chen, Liyan Liu, et al. (30 authors, incl. <b>Huanyao Zhang</b>)</p>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2607.24850'>Paper</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:Tyk-4Ss8FVUC'></span></p></li>
+
+<li><p class='pub-title'>Training Verifier to Assessing Complex Real-World Tool-Use Trajectories</p>
+<p class='pub-authors'>Linzhuang Sun, Mingyang Chen, Hao Liang, Tianpeng Li, Zhou Yijie, Chenzheng Zhu, Tianyu Guo, <b>Huanyao Zhang</b>, Jingxuan Wei, Bihui Yu, Fan Yang, Wentao Zhang</p>
+<p class='pub-meta'><span class='pub-venue'>ACL 2026 Findings</span> <span class='cit show_paper_citations' data='mekXxG4AAAAJ:roLk4NBRz8UC'></span></p></li>
+
+<li><p class='pub-title'>SemanticMLLM: Boosting Vision-Language Understanding in Multimodal Large Language Models via Domain Expert Integration</p>
+<p class='pub-authors'>Yongqiang Zhao, Zhenyu Li, <b>Huanyao Zhang</b>, Zhi Jin, Feng Zhang, Ziliang Wang, Lianwei Wu, Haiyan Zhao, Xinhai Xu</p>
+<p class='pub-meta'><span class='pub-venue'>SCIENCE CHINA Information Sciences 2026</span> <span class='cit show_paper_citations' data='mekXxG4AAAAJ:YsMSGLbcyi4C'></span></p></li>
+
+<li><p class='pub-title'>OpenWorldLib: A Unified Codebase and Definition of Advanced World Models</p>
+<p class='pub-authors'>DataFlow Team, Bohan Zeng, Daili Hua, Kaixin Zhu, et al. (40+ authors, incl. <b>Huanyao Zhang</b>)</p>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2604.04707'>Paper</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:zYLM7Y9cAGgC'></span></p></li>
+
+<li><p class='pub-title'>BrowseComp-V³: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents</p>
+<p class='pub-authors'><b>Huanyao Zhang</b>, Jiepeng Zhou, Bo Li, Bowen Zhou, Yanzhe Shan, Haishan Lu, Zhiyong Cao, Jiaoyang Chen, et al.</p>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2602.12876'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/BrowseComp-V3'>Code</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:IjCSPb-OGe4C'></span></p></li>
+
+<li><p class='pub-title'>RAGShaper: Eliciting Sophisticated Agentic RAG Skills via Automated Data Synthesis</p>
+<p class='pub-authors'>Zhengwei Tao, Bo Li, Jialong Wu, Guochen Yan, <b>Huanyao Zhang</b>, Jiahao Xu, Haitao Mi, Wentao Zhang</p>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2601.08699'>Paper</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:qjMakFHDy7sC'></span></p></li>
+
+<li><p class='pub-title'>MME-VideoOCR: Evaluating OCR-Based Capabilities of Multimodal LLMs in Video Scenarios</p>
+<p class='pub-authors'>Yang Shi*, Huanqian Wang*, Wulin Xie*, <b>Huanyao Zhang*</b>, Lijie Zhao*, Yi-Fan Zhang*, et al.</p>
+<p class='pub-meta'><span class='pub-venue'>NeurIPS 2025</span> <span class='cit show_paper_citations' data='mekXxG4AAAAJ:d1gkVwhDpl0C'></span></p></li>
+
+<li><p class='pub-title'>AI-SearchPlanner: Modular Agentic Search via Pareto-Optimal Multi-Objective Reinforcement Learning</p>
+<p class='pub-authors'>Lang Mei, Zhihan Yang, Xiaohan Yu, <b>Huanyao Zhang</b>, Chong Chen</p>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2025</span> [<a href='https://arxiv.org/abs/2508.20368'>Paper</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:9yKSN-GCB0IC'></span></p></li>
+
+<li><p class='pub-title'>AdaMixT: Adaptive Weighted Mixture of Multi-Scale Expert Transformers for Time Series Forecasting</p>
+<p class='pub-authors'><b>Huanyao Zhang</b>, Jiaye Lin, Wentao Zhang, Haitao Yuan, Guoliang Li</p>
+<p class='pub-meta'><span class='pub-venue'>IJCAI 2025</span> <span class='cit show_paper_citations' data='mekXxG4AAAAJ:u-x6o8ySG0sC'></span></p></li>
+
+</ul>
+
+# 🛠 Projects
+- **Tencent Hunyuan (Hy) models** *(contributor)*: long-horizon agent data synthesis and SFT/RL training.
+  - *2026.11* **Hy4** [[Blog](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)] [[GitHub](https://github.com/Tencent-Hunyuan/Hy4)]
+  - *2026.08* **Hy4-preview** [[GitHub](https://github.com/Tencent-Hunyuan/Hy4-preview)] [[🤗 Model](https://huggingface.co/tencent/Hy4-preview)]
+  - *2026.07* **Hy3** [[GitHub](https://github.com/Tencent-Hunyuan/Hy3)] [[🤗 Model](https://huggingface.co/tencent/Hy3)]
+  - *2026.04* **Hy3-preview** [[Blog](https://www.tencent.com/tencent-unveils-hy3-preview-model-enhances-agent-capabilities-and-real-world-usability/)] [[GitHub](https://github.com/Tencent-Hunyuan/Hy3-preview)]
+- **[AgentFlow](https://github.com/OpenDCAI/AgentFlow)** *(core contributor)*: a unified agent data synthesis framework with a closed loop of heuristic tree search, trajectory evaluation, and reverse task synthesis, covering multimodal deep search, GUI interaction, and embodied manipulation.
+- **[DataFlow](https://github.com/OpenDCAI/DataFlow)** *(core contributor)*: a data-centric framework for LLM data preparation.
+
+# 💻 Internships
+- *2026.04 – present*: **Tencent**, Hunyuan LLM team, post-training research intern (Qingyun Program). Long-horizon agent data synthesis and SFT/RL training for the Hunyuan models.
+- *2025.07 – 2026.01*: **Huawei**, ICT BG, post-training research intern. Built a multimodal deep-search agent with tree-search trajectory synthesis, SFT cold start, and RL.
+
+# 📖 Education
+- *2023.09 – present*: Ph.D. in Computer Science, **Peking University**.
+- *2019.09 – 2023.06*: B.Eng. in Computer Science, **Harbin Institute of Technology**.
+
+# 🎖 Honors and Awards
+- Young Elite Scientists Sponsorship Program for Ph.D. Students, China Association for Science and Technology (CAST)
+- National Scholarship
+- Yang Fuqing & Wang Yangyuan Academician Scholarship, Peking University
+- Luo Yuehua Scholarship, Jiukun Scholarship, Peking University
+- Merit Student, Outstanding Student Cadre, Outstanding Research Award, Peking University
+- Finalist (Outstanding Winner nominee), MCM/ICM
