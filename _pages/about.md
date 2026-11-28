@@ -50,63 +50,63 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 
 <li><p class='pub-title'>MMSearch-OPD: Easy Made Hard, Hard Made Learnable for Long-Horizon Multimodal Search Agents</p>
 <p class='pub-authors'><b>Huanyao Zhang*</b>, Jiepeng Zhou*, Jiaye Lin*, On Tai Tang, Jingtian Hao, Mugeng Liu, Ru Peng, Lang Mei, Xiaohan Yu, Liyan Liu, Chong Chen, Wentao Zhang</p>
-<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2610.22240'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/MMSearch-OPD'>Code</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:LkGwnXOMwfcC'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2610.22240'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/MMSearch-OPD'>Code</a>]</p></li>
 
 <li><p class='pub-title'>Long-MDR: Long-Context Reinforcement Learning for Multimodal Deep-Research Agents</p>
 <p class='pub-authors'>On Tai Tang, <b>Huanyao Zhang</b>, Jiepeng Zhou, Wentao Zhang</p>
-<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2610.05195'>Paper</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:Se3iqnhoufwC'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2610.05195'>Paper</a>]</p></li>
 
 <li><p class='pub-title'>DocDancer: Towards Agentic Document-Grounded Information Seeking</p>
 <p class='pub-authors'>Qintong Zhang, Xinjie Lv, Jialong Wu, Baixuan Li, Zhengwei Tao, Guochen Yan, <b>Huanyao Zhang</b>, Bin Wang, Jiahao Xu, Haitao Mi, Wentao Zhang</p>
-<p class='pub-meta'><span class='pub-venue'>EMNLP 2026</span> [<a href='https://arxiv.org/abs/2601.05163'>Paper</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:2osOgNQ5qMEC'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>EMNLP 2026</span> [<a href='https://arxiv.org/abs/2601.05163'>Paper</a>]</p></li>
 
 <li><p class='pub-title'>DeltaUI: Framework-Normalized UI State Transition Modeling for Multi-Task Front-End Engineering</p>
 <p class='pub-authors'>Jiaye Lin*, Zhongxu Guan*, <b>Huanyao Zhang*</b>, Zonghao Ying, Yuehan Zhang, Bohan Zeng, Jiepeng Zhou, Peilin Zhao, Wentao Zhang</p>
-<p class='pub-meta'><span class='pub-venue'>ACM MM 2026</span> <span class='cit show_paper_citations' data='mekXxG4AAAAJ:UebtZRa9Y70C'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>ACM MM 2026</span></p></li>
 
 <li><p class='pub-title'>DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents</p>
 <p class='pub-authors'><b>Huanyao Zhang*</b>, Jiepeng Zhou*, Runhao Zhao*, Yanzhe Shan, Jiaoyang Chen, Bowen Zhou, Bo Li, Fang Wang, et al.</p>
-<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2608.01827'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/DeepVoyager-VL'>Code</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:Y0pCki6q_DkC'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2608.01827'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/DeepVoyager-VL'>Code</a>]</p></li>
 
 <li><p class='pub-title'>ANCHOR: Taming Entropy Dynamics for Stable and Efficient Reasoning of Large Language Models</p>
 <p class='pub-authors'>Cong Qin, Jiaye Lin, Xiaoliang Fu, Yangyi Fang, Chaowen Hu, <b>Huanyao Zhang</b>, Yifu Guo, Zheyuan Gu, Kaitong Qin, Jiawen Kang, Deyang Ding, Peilin Zhao</p>
-<p class='pub-meta'><span class='pub-venue'>KDD 2026</span> <span class='cit show_paper_citations' data='mekXxG4AAAAJ:W7OEmFMy1HYC'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>KDD 2026</span></p></li>
 
 <li><p class='pub-title'>SearchArt: Training Long-Horizon Search Agent with Scalable Synthetic and Verified Task</p>
 <p class='pub-authors'>Lang Mei, Xiaohan Yu, Chong Chen, Liyan Liu, et al. (30 authors, incl. <b>Huanyao Zhang</b>)</p>
-<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2607.24850'>Paper</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:Tyk-4Ss8FVUC'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2607.24850'>Paper</a>]</p></li>
 
 <li><p class='pub-title'>Training Verifier to Assessing Complex Real-World Tool-Use Trajectories</p>
 <p class='pub-authors'>Linzhuang Sun, Mingyang Chen, Hao Liang, Tianpeng Li, Zhou Yijie, Chenzheng Zhu, Tianyu Guo, <b>Huanyao Zhang</b>, Jingxuan Wei, Bihui Yu, Fan Yang, Wentao Zhang</p>
-<p class='pub-meta'><span class='pub-venue'>ACL 2026 Findings</span> <span class='cit show_paper_citations' data='mekXxG4AAAAJ:roLk4NBRz8UC'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>ACL 2026 Findings</span></p></li>
 
 <li><p class='pub-title'>SemanticMLLM: Boosting Vision-Language Understanding in Multimodal Large Language Models via Domain Expert Integration</p>
 <p class='pub-authors'>Yongqiang Zhao, Zhenyu Li, <b>Huanyao Zhang</b>, Zhi Jin, Feng Zhang, Ziliang Wang, Lianwei Wu, Haiyan Zhao, Xinhai Xu</p>
-<p class='pub-meta'><span class='pub-venue'>SCIENCE CHINA Information Sciences 2026</span> <span class='cit show_paper_citations' data='mekXxG4AAAAJ:YsMSGLbcyi4C'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>SCIENCE CHINA Information Sciences 2026</span></p></li>
 
 <li><p class='pub-title'>OpenWorldLib: A Unified Codebase and Definition of Advanced World Models</p>
 <p class='pub-authors'>DataFlow Team, Bohan Zeng, Daili Hua, Kaixin Zhu, et al. (40+ authors, incl. <b>Huanyao Zhang</b>)</p>
-<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2604.04707'>Paper</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:zYLM7Y9cAGgC'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2604.04707'>Paper</a>]</p></li>
 
 <li><p class='pub-title'>BrowseComp-V³: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents</p>
 <p class='pub-authors'><b>Huanyao Zhang</b>, Jiepeng Zhou, Bo Li, Bowen Zhou, Yanzhe Shan, Haishan Lu, Zhiyong Cao, Jiaoyang Chen, et al.</p>
-<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2602.12876'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/BrowseComp-V3'>Code</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:IjCSPb-OGe4C'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2602.12876'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/BrowseComp-V3'>Code</a>]</p></li>
 
 <li><p class='pub-title'>RAGShaper: Eliciting Sophisticated Agentic RAG Skills via Automated Data Synthesis</p>
 <p class='pub-authors'>Zhengwei Tao, Bo Li, Jialong Wu, Guochen Yan, <b>Huanyao Zhang</b>, Jiahao Xu, Haitao Mi, Wentao Zhang</p>
-<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2601.08699'>Paper</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:qjMakFHDy7sC'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2601.08699'>Paper</a>]</p></li>
 
 <li><p class='pub-title'>MME-VideoOCR: Evaluating OCR-Based Capabilities of Multimodal LLMs in Video Scenarios</p>
 <p class='pub-authors'>Yang Shi*, Huanqian Wang*, Wulin Xie*, <b>Huanyao Zhang*</b>, Lijie Zhao*, Yi-Fan Zhang*, et al.</p>
-<p class='pub-meta'><span class='pub-venue'>NeurIPS 2025</span> <span class='cit show_paper_citations' data='mekXxG4AAAAJ:d1gkVwhDpl0C'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>NeurIPS 2025</span></p></li>
 
 <li><p class='pub-title'>AI-SearchPlanner: Modular Agentic Search via Pareto-Optimal Multi-Objective Reinforcement Learning</p>
 <p class='pub-authors'>Lang Mei, Zhihan Yang, Xiaohan Yu, <b>Huanyao Zhang</b>, Chong Chen</p>
-<p class='pub-meta'><span class='pub-venue'>arXiv 2025</span> [<a href='https://arxiv.org/abs/2508.20368'>Paper</a>] <span class='cit show_paper_citations' data='mekXxG4AAAAJ:9yKSN-GCB0IC'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2025</span> [<a href='https://arxiv.org/abs/2508.20368'>Paper</a>]</p></li>
 
 <li><p class='pub-title'>AdaMixT: Adaptive Weighted Mixture of Multi-Scale Expert Transformers for Time Series Forecasting</p>
 <p class='pub-authors'><b>Huanyao Zhang</b>, Jiaye Lin, Wentao Zhang, Haitao Yuan, Guoliang Li</p>
-<p class='pub-meta'><span class='pub-venue'>IJCAI 2025</span> <span class='cit show_paper_citations' data='mekXxG4AAAAJ:u-x6o8ySG0sC'></span></p></li>
+<p class='pub-meta'><span class='pub-venue'>IJCAI 2025</span></p></li>
 
 </ul>
 
