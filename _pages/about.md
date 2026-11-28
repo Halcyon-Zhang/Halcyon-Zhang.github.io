@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. student in Computer Science at the School of Computer Science, **Peking University** (2023 – present), supervised by Prof. Donghong Liu and co-supervised by Prof. Bin Cui and Asst. Prof. Wentao Zhang. Before that, I received my B.Eng. in Computer Science from **Harbin Institute of Technology** (2019 – 2023).
+I am a Ph.D. student in Computer Science at the School of Computer Science, **Peking University** (2023 – present), advised by Prof. Bin Cui and Asst. Prof. Wentao Zhang. Before that, I received my B.Eng. in Computer Science from **Harbin Institute of Technology** (2019 – 2023).
 
 My research focuses on **long-horizon and multimodal agents**, especially **multimodal deep search**: agents that interact with the open web over dozens of turns to find and combine information spread across web pages and modalities. My work covers:
 - **Evaluation**: verifiable benchmarks with process-level (sub-goal) evaluation for multimodal browsing agents.
