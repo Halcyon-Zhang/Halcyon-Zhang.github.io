@@ -121,7 +121,7 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 
 # 🌐 Academic Services
 - **Workshop Co-Chair**: *AI for Scientific Sensing and Discovery*, [BDDM 2026](https://www.icbddm.org/data-mining-2/)
-- **Conference Reviewer**: ICLR, NeurIPS, ACL (ARR), WWW, AAAI
+- **Conference Reviewer**: ICLR, NeurIPS, ACL, WWW, AAAI
 
 # 💻 Internships
 - *2026.04 – present*: **Tencent**, Hunyuan LLM team, post-training research intern (Qingyun Program). Works on ProgramBench-oriented data synthesis for long-horizon coding agents, and applies the data to SFT and RL training of the Hunyuan models.
