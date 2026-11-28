@@ -20,7 +20,7 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 
 # 🔥 News
 - *2026.11*: &nbsp;🎤 Served as a **Workshop Co-Chair** of *AI for Scientific Sensing and Discovery* at [BDDM 2026](https://www.icbddm.org/data-mining-2/) (the 4th International Conference on Big Data and Data Mining), Changsha, China.
-- *2026.11*: &nbsp;🚀 **Hy4** is officially released! I am responsible for its **ProgramBench** data synthesis and training, where Hy4 reaches domestic SOTA among contemporaneous models; I also work on other long-horizon agent tasks across law, finance, coding, and games. [[Blog](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)]
+- *2026.11*: &nbsp;🚀 **Hy4** is officially released! I am responsible for its **ProgramBench** data synthesis and training, where Hy4 reaches domestic SOTA among contemporaneous models; I also work on other long-horizon coding tasks such as SWE-Marathon and FrontierSWE. [[Blog](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)]
 - *2026.10*: &nbsp;📄 *MMSearch-OPD* is released on [arXiv](https://arxiv.org/abs/2610.22240).
 - *2026.08*: &nbsp;🚀 **Hy4-preview** (770B MoE, 1M context) is released and open-sourced. Contributed ProgramBench data synthesis and SFT/RL training for long-horizon coding. [[GitHub](https://github.com/Tencent-Hunyuan/Hy4-preview)]
 - *2026.08*: &nbsp;🎉 *DocDancer* is accepted to **EMNLP 2026**.
