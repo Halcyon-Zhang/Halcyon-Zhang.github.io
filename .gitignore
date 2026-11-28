@@ -4,6 +4,6 @@ push.sh
 _site/
 .sass-cache/
 .jekyll-cache/
-vendor/
+/vendor/
 .bundle/
 .local/
