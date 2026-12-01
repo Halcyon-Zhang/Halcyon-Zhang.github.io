@@ -19,17 +19,18 @@ My research focuses on **long-horizon agents**, with two main threads:
 I am currently a post-training research intern on the **Tencent Hunyuan** LLM team.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Three papers are accepted to **AAAI 2027**: *DeepVoyager-VL* (co-first author), *Generating Missing Relations for Long-Horizon Dialogue Memory*, and *V-Socrate*.
 - *2026.11*: &nbsp;🎤 Served as a **Workshop Co-Chair** of *AI for Scientific Sensing and Discovery* at [BDDM 2026](https://www.icbddm.org/data-mining-2/) (the 4th International Conference on Big Data and Data Mining), Changsha, China.
 - *2026.11*: &nbsp;🚀 **Hy4** is officially released! I am responsible for its **ProgramBench** data synthesis and training, where Hy4 reaches domestic SOTA among contemporaneous models; I also work on other long-horizon coding tasks such as SWE-Marathon and FrontierSWE. [[Blog](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)]
 - *2026.10*: &nbsp;📄 *MMSearch-OPD* is released on [arXiv](https://arxiv.org/abs/2610.22240).
 - *2026.08*: &nbsp;🚀 **Hy4-preview** (770B MoE, 1M context) is released and open-sourced. Contributed ProgramBench data synthesis and SFT/RL training for long-horizon coding. [[GitHub](https://github.com/Tencent-Hunyuan/Hy4-preview)]
 - *2026.08*: &nbsp;🎉 *DocDancer* is accepted to **EMNLP 2026**.
 - *2026.08*: &nbsp;📄 *DeepVoyager-VL* is released on [arXiv](https://arxiv.org/abs/2608.01827).
-- *2026.07*: &nbsp;🎉 *DeltaUI* is accepted to **ACM MM 2026**.
 
 <details class='news-more'><summary>Show more</summary>
 <div markdown="1">
 
+- *2026.07*: &nbsp;🎉 *DeltaUI* is accepted to **ACM MM 2026**.
 - *2026.07*: &nbsp;🚀 **Hy3** is officially released and open-sourced. Contributed ProgramBench data synthesis and SFT/RL training. [[GitHub](https://github.com/Tencent-Hunyuan/Hy3)]
 - *2026.05*: &nbsp;🎉 *ANCHOR* is accepted to **KDD 2026**.
 - *2026.04*: &nbsp;🚀 **Hy3-preview** is released and open-sourced. Contributed ProgramBench data synthesis and SFT/RL training. [[Blog](https://www.tencent.com/tencent-unveils-hy3-preview-model-enhances-agent-capabilities-and-real-world-usability/)]
@@ -48,6 +49,18 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 
 <ul class='pub-list'>
 
+<li><p class='pub-title'>DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents</p>
+<p class='pub-authors'><b>Huanyao Zhang*</b>, Jiepeng Zhou*, Runhao Zhao*, Yanzhe Shan, Jiaoyang Chen, Bowen Zhou, Bo Li, Fang Wang, et al.</p>
+<p class='pub-meta'><span class='pub-venue'>AAAI 2027</span> [<a href='https://arxiv.org/abs/2608.01827'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/DeepVoyager-VL'>Code</a>]</p></li>
+
+<li><p class='pub-title'>Generating Missing Relations for Long-Horizon Dialogue Memory</p>
+<p class='pub-authors'>Runhao Zhao, Jiaze Song, <b>Huanyao Zhang</b>, Yanhui Yang, Minghao Xu, Zhengpin Li, Yaqing Sheng, Xuemei Yao, Wentao Tang, Yinghan Zhang, Qinghua Zhao, Jiuyang Tang, Weixin Zeng</p>
+<p class='pub-meta'><span class='pub-venue'>AAAI 2027</span></p></li>
+
+<li><p class='pub-title'>V-Socrate: Socratic Multi-Agent Keyframe Selection for Long Video Understanding</p>
+<p class='pub-authors'>Jiepeng Zhou, <b>Huanyao Zhang</b>, Jin Cui, Shen Li, Jiaye Lin, Yongqiang Zhao, Hongzhen Huang, Linyu Li, Guang Liu</p>
+<p class='pub-meta'><span class='pub-venue'>AAAI 2027</span></p></li>
+
 <li><p class='pub-title'>MMSearch-OPD: Easy Made Hard, Hard Made Learnable for Long-Horizon Multimodal Search Agents</p>
 <p class='pub-authors'><b>Huanyao Zhang*</b>, Jiepeng Zhou*, Jiaye Lin*, On Tai Tang, Jingtian Hao, Mugeng Liu, Ru Peng, Lang Mei, Xiaohan Yu, Liyan Liu, Chong Chen, Wentao Zhang</p>
 <p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2610.22240'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/MMSearch-OPD'>Code</a>]</p></li>
@@ -63,10 +76,6 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 <li><p class='pub-title'>DeltaUI: Framework-Normalized UI State Transition Modeling for Multi-Task Front-End Engineering</p>
 <p class='pub-authors'>Jiaye Lin*, Zhongxu Guan*, <b>Huanyao Zhang*</b>, Zonghao Ying, Yuehan Zhang, Bohan Zeng, Jiepeng Zhou, Peilin Zhao, Wentao Zhang</p>
 <p class='pub-meta'><span class='pub-venue'>ACM MM 2026</span></p></li>
-
-<li><p class='pub-title'>DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents</p>
-<p class='pub-authors'><b>Huanyao Zhang*</b>, Jiepeng Zhou*, Runhao Zhao*, Yanzhe Shan, Jiaoyang Chen, Bowen Zhou, Bo Li, Fang Wang, et al.</p>
-<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2608.01827'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/DeepVoyager-VL'>Code</a>]</p></li>
 
 <li><p class='pub-title'>ANCHOR: Taming Entropy Dynamics for Stable and Efficient Reasoning of Large Language Models</p>
 <p class='pub-authors'>Cong Qin, Jiaye Lin, Xiaoliang Fu, Yangyi Fang, Chaowen Hu, <b>Huanyao Zhang</b>, Yifu Guo, Zheyuan Gu, Kaitong Qin, Jiawen Kang, Deyang Ding, Peilin Zhao</p>
