@@ -50,7 +50,7 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 <ul class='pub-list'>
 
 <li><p class='pub-title'>DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents</p>
-<p class='pub-authors'><b>Huanyao Zhang*</b>, Jiepeng Zhou*, Runhao Zhao*, Yanzhe Shan, Jiaoyang Chen, Bowen Zhou, Bo Li, Fang Wang, et al.</p>
+<p class='pub-authors'><b>Huanyao Zhang*</b>, Jiepeng Zhou*, Runhao Zhao*, Yanzhe Shan, Jiaoyang Chen, Bowen Zhou, Bo Li, Fang Wang, Jialong Wu, Zhengwei Tao, Lang Mei, Xiaohan Yu, Chong Chen, Wentao Zhang</p>
 <p class='pub-meta'><span class='pub-venue'>AAAI 2027</span> [<a href='https://arxiv.org/abs/2608.01827'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/DeepVoyager-VL'>Code</a>]</p></li>
 
 <li><p class='pub-title'>Generating Missing Relations for Long-Horizon Dialogue Memory</p>
