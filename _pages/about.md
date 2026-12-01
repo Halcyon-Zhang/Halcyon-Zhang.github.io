@@ -19,7 +19,7 @@ My research focuses on **long-horizon agents**, with two main threads:
 I am currently a post-training research intern on the **Tencent Hunyuan** LLM team.
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉 Three papers are accepted to **AAAI 2027**: *DeepVoyager-VL* (co-first author), *Generating Missing Relations for Long-Horizon Dialogue Memory*, and *V-Socrate*.
+- *2026.12*: &nbsp;🎉 Three co-first-author papers are accepted to **AAAI 2027**: *DeepVoyager-VL*, *Generating Missing Relations for Long-Horizon Dialogue Memory*, and *V-Socrate*.
 - *2026.11*: &nbsp;🎤 Served as a **Workshop Co-Chair** of *AI for Scientific Sensing and Discovery* at [BDDM 2026](https://www.icbddm.org/data-mining-2/) (the 4th International Conference on Big Data and Data Mining), Changsha, China.
 - *2026.11*: &nbsp;🚀 **Hy4** is officially released! I am responsible for its **ProgramBench** data synthesis and training, where Hy4 reaches domestic SOTA among contemporaneous models; I also work on other long-horizon coding tasks such as SWE-Marathon and FrontierSWE. [[Blog](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)]
 - *2026.10*: &nbsp;📄 *MMSearch-OPD* is released on [arXiv](https://arxiv.org/abs/2610.22240).
@@ -54,11 +54,11 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 <p class='pub-meta'><span class='pub-venue'>AAAI 2027</span> [<a href='https://arxiv.org/abs/2608.01827'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/DeepVoyager-VL'>Code</a>]</p></li>
 
 <li><p class='pub-title'>Generating Missing Relations for Long-Horizon Dialogue Memory</p>
-<p class='pub-authors'>Runhao Zhao, Jiaze Song, <b>Huanyao Zhang</b>, Yanhui Yang, Minghao Xu, Zhengpin Li, Yaqing Sheng, Xuemei Yao, Wentao Tang, Yinghan Zhang, Qinghua Zhao, Jiuyang Tang, Weixin Zeng</p>
+<p class='pub-authors'>Runhao Zhao*, Jiaze Song*, <b>Huanyao Zhang*</b>, Yanhui Yang, Minghao Xu, Zhengpin Li, Yaqing Sheng, Xuemei Yao, Wentao Tang, Yinghan Zhang, Qinghua Zhao, Jiuyang Tang, Weixin Zeng</p>
 <p class='pub-meta'><span class='pub-venue'>AAAI 2027</span></p></li>
 
 <li><p class='pub-title'>V-Socrate: Socratic Multi-Agent Keyframe Selection for Long Video Understanding</p>
-<p class='pub-authors'>Jiepeng Zhou, <b>Huanyao Zhang</b>, Jin Cui, Shen Li, Jiaye Lin, Yongqiang Zhao, Hongzhen Huang, Linyu Li, Guang Liu</p>
+<p class='pub-authors'>Jiepeng Zhou*, <b>Huanyao Zhang*</b>, Jin Cui, Shen Li, Jiaye Lin, Yongqiang Zhao, Hongzhen Huang, Linyu Li, Guang Liu</p>
 <p class='pub-meta'><span class='pub-venue'>AAAI 2027</span></p></li>
 
 <li><p class='pub-title'>MMSearch-OPD: Easy Made Hard, Hard Made Learnable for Long-Horizon Multimodal Search Agents</p>
