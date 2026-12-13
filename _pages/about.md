@@ -22,6 +22,7 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 - *2026.12*: &nbsp;🎉 Three co-first-author papers are accepted to **AAAI 2027**: *DeepVoyager-VL*, *Generating Missing Relations for Long-Horizon Dialogue Memory*, and *V-Socrate*.
 - *2026.11*: &nbsp;🎤 Served as a **Workshop Co-Chair** of *AI for Scientific Sensing and Discovery* at [BDDM 2026](https://www.icbddm.org/data-mining-2/) (the 4th International Conference on Big Data and Data Mining), Changsha, China.
 - *2026.11*: &nbsp;🚀 **Hy4** is officially released! I am responsible for its **ProgramBench** data synthesis and training, where Hy4 reaches domestic SOTA among contemporaneous models; I also work on other long-horizon coding tasks such as SWE-Marathon and FrontierSWE. [[Blog](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)]
+- *2026.11*: &nbsp;🎉 *The Floor Is Not the Limit*, on recovering atmospheric backscatter from spaceborne lidar, is accepted to the **KDD 2027** AI4Sciences Track.
 - *2026.10*: &nbsp;📄 *MMSearch-OPD* is released on [arXiv](https://arxiv.org/abs/2610.22240).
 - *2026.08*: &nbsp;🚀 **Hy4-preview** (770B MoE, 1M context) is released and open-sourced. Contributed ProgramBench data synthesis and SFT/RL training for long-horizon coding. [[GitHub](https://github.com/Tencent-Hunyuan/Hy4-preview)]
 - *2026.08*: &nbsp;🎉 *DocDancer* is accepted to **EMNLP 2026**.
@@ -60,6 +61,10 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 <li><p class='pub-title'>V-Socrate: Socratic Multi-Agent Keyframe Selection for Long Video Understanding</p>
 <p class='pub-authors'>Jiepeng Zhou*, <b>Huanyao Zhang*</b>, Jin Cui, Shen Li, Jiaye Lin, Yongqiang Zhao, Hongzhen Huang, Linyu Li, Guang Liu</p>
 <p class='pub-meta'><span class='pub-venue'>AAAI 2027</span></p></li>
+
+<li><p class='pub-title'>The Floor Is Not the Limit: Recovering Atmospheric Backscatter from Spaceborne Lidar via Physics-Aligned Encoding</p>
+<p class='pub-authors'>Tianchi Xu, Yuanpeng He, Jintao Xu, Kang He, Linyu Li, <b>Huanyao Zhang</b>, Dongming Jin, Bohan Zhou, Wenpin Jiao, Zhi Jin</p>
+<p class='pub-meta'><span class='pub-venue'>KDD 2027</span></p></li>
 
 <li><p class='pub-title'>MMSearch-OPD: Easy Made Hard, Hard Made Learnable for Long-Horizon Multimodal Search Agents</p>
 <p class='pub-authors'><b>Huanyao Zhang*</b>, Jiepeng Zhou*, Jiaye Lin*, On Tai Tang, Jingtian Hao, Mugeng Liu, Ru Peng, Lang Mei, Xiaohan Yu, Liyan Liu, Chong Chen, Wentao Zhang</p>
