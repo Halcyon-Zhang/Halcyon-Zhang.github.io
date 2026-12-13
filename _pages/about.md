@@ -66,6 +66,10 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 <p class='pub-authors'>Tianchi Xu, Yuanpeng He, Jintao Xu, Kang He, Linyu Li, <b>Huanyao Zhang</b>, Dongming Jin, Bohan Zhou, Wenpin Jiao, Zhi Jin</p>
 <p class='pub-meta'><span class='pub-venue'>KDD 2027</span></p></li>
 
+<li><p class='pub-title'>MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures</p>
+<p class='pub-authors'>Xiaohan Yu, Liyan Liu, Tao Xu, Xiangnan Chen, et al. (22 authors, incl. <b>Huanyao Zhang</b>)</p>
+<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2612.05121'>Paper</a>]</p></li>
+
 <li><p class='pub-title'>MMSearch-OPD: Easy Made Hard, Hard Made Learnable for Long-Horizon Multimodal Search Agents</p>
 <p class='pub-authors'><b>Huanyao Zhang*</b>, Jiepeng Zhou*, Jiaye Lin*, On Tai Tang, Jingtian Hao, Mugeng Liu, Ru Peng, Lang Mei, Xiaohan Yu, Liyan Liu, Chong Chen, Wentao Zhang</p>
 <p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2610.22240'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/MMSearch-OPD'>Code</a>]</p></li>
