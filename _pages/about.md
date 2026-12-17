@@ -19,6 +19,7 @@ My research focuses on **long-horizon agents**, with two main threads:
 I am currently a post-training research intern on the **Tencent Hunyuan** LLM team.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Two papers are accepted to **ICLR 2027**: *BrowseComp-V³* (first author) and *CalibHyper*.
 - *2026.12*: &nbsp;🎉 Three co-first-author papers are accepted to **AAAI 2027**: *DeepVoyager-VL*, *Generating Missing Relations for Long-Horizon Dialogue Memory*, and *V-Socrate*.
 - *2026.11*: &nbsp;🎤 Served as a **Workshop Co-Chair** of *AI for Scientific Sensing and Discovery* at [BDDM 2026](https://www.icbddm.org/data-mining-2/) (the 4th International Conference on Big Data and Data Mining), Changsha, China.
 - *2026.11*: &nbsp;🚀 **Hy4** is officially released! I am responsible for its **ProgramBench** data synthesis and training, where Hy4 reaches domestic SOTA among contemporaneous models; I also work on other long-horizon coding tasks such as SWE-Marathon and FrontierSWE. [[Blog](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)]
@@ -26,11 +27,11 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 - *2026.10*: &nbsp;📄 *MMSearch-OPD* is released on [arXiv](https://arxiv.org/abs/2610.22240).
 - *2026.08*: &nbsp;🚀 **Hy4-preview** (770B MoE, 1M context) is released and open-sourced. Contributed ProgramBench data synthesis and SFT/RL training for long-horizon coding. [[GitHub](https://github.com/Tencent-Hunyuan/Hy4-preview)]
 - *2026.08*: &nbsp;🎉 *DocDancer* is accepted to **EMNLP 2026**.
-- *2026.08*: &nbsp;📄 *DeepVoyager-VL* is released on [arXiv](https://arxiv.org/abs/2608.01827).
 
 <details class='news-more'><summary>Show more</summary>
 <div markdown="1">
 
+- *2026.08*: &nbsp;📄 *DeepVoyager-VL* is released on [arXiv](https://arxiv.org/abs/2608.01827).
 - *2026.07*: &nbsp;🎉 *DeltaUI* is accepted to **ACM MM 2026**.
 - *2026.07*: &nbsp;🚀 **Hy3** is officially released and open-sourced. Contributed ProgramBench data synthesis and SFT/RL training. [[GitHub](https://github.com/Tencent-Hunyuan/Hy3)]
 - *2026.05*: &nbsp;🎉 *ANCHOR* is accepted to **KDD 2026**.
@@ -49,6 +50,14 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 <p class='pub-note'>* : equal contribution. See also <a href='https://scholar.google.com/citations?user=mekXxG4AAAAJ'>Google Scholar</a>.</p>
 
 <ul class='pub-list'>
+
+<li><p class='pub-title'>BrowseComp-V³: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents</p>
+<p class='pub-authors'><b>Huanyao Zhang</b>, Jiepeng Zhou, Bo Li, Bowen Zhou, Yanzhe Shan, Haishan Lu, Zhiyong Cao, Jiaoyang Chen, et al.</p>
+<p class='pub-meta'><span class='pub-venue'>ICLR 2027</span> [<a href='https://arxiv.org/abs/2602.12876'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/BrowseComp-V3'>Code</a>]</p></li>
+
+<li><p class='pub-title'>CalibHyper: Chance-Corrected Relational Hypergraphs for Few-Shot Molecular Property Prediction</p>
+<p class='pub-authors'>Linyu Li, Zhi Jin, Yuanpeng He, Dongming Jin, Huanyu Liu, <b>Huanyao Zhang</b>, Haoran Duan, Heng Tian, Gadeng Luosang, Nyima Tashi</p>
+<p class='pub-meta'><span class='pub-venue'>ICLR 2027</span> [<a href='https://arxiv.org/abs/2609.33342'>Paper</a>]</p></li>
 
 <li><p class='pub-title'>DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents</p>
 <p class='pub-authors'><b>Huanyao Zhang*</b>, Jiepeng Zhou*, Runhao Zhao*, Yanzhe Shan, Jiaoyang Chen, Bowen Zhou, Bo Li, Fang Wang, Jialong Wu, Zhengwei Tao, Lang Mei, Xiaohan Yu, Chong Chen, Wentao Zhang</p>
@@ -105,10 +114,6 @@ I am currently a post-training research intern on the **Tencent Hunyuan** LLM te
 <li><p class='pub-title'>OpenWorldLib: A Unified Codebase and Definition of Advanced World Models</p>
 <p class='pub-authors'>DataFlow Team, Bohan Zeng, Daili Hua, Kaixin Zhu, et al. (40+ authors, incl. <b>Huanyao Zhang</b>)</p>
 <p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2604.04707'>Paper</a>]</p></li>
-
-<li><p class='pub-title'>BrowseComp-V³: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents</p>
-<p class='pub-authors'><b>Huanyao Zhang</b>, Jiepeng Zhou, Bo Li, Bowen Zhou, Yanzhe Shan, Haishan Lu, Zhiyong Cao, Jiaoyang Chen, et al.</p>
-<p class='pub-meta'><span class='pub-venue'>arXiv 2026</span> [<a href='https://arxiv.org/abs/2602.12876'>Paper</a>] [<a href='https://github.com/Halcyon-Zhang/BrowseComp-V3'>Code</a>]</p></li>
 
 <li><p class='pub-title'>RAGShaper: Eliciting Sophisticated Agentic RAG Skills via Automated Data Synthesis</p>
 <p class='pub-authors'>Zhengwei Tao, Bo Li, Jialong Wu, Guochen Yan, <b>Huanyao Zhang</b>, Jiahao Xu, Haitao Mi, Wentao Zhang</p>
